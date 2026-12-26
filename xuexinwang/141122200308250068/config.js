@@ -30,7 +30,7 @@ var XUEXIN_CONFIG = {
       "学科/专业": "工学",
       "学位证书编号": "4680 44560 43982757 44",
       "学位证书编号_学位页": "6974 82020 22380306 50",
-      "录取照片": "https://mxa.us.ci/upload/85f619fd-7c9b-4ee3-a4de-6cb1ec0a8c87.png",
+      "录取照片": "https://mxa.us.ci/upload/0e1c4c2b-07b9-4b94-bd9c-4a26bccc832c.png",
       "学历照片": "",
       "password": "123456",
       "username": "141122200308250068",
